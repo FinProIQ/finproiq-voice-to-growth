@@ -81,3 +81,9 @@ table.proj{width:100%;border-collapse:collapse;font-size:14px}
 select.fld{text-overflow:ellipsis}
 .facts>*{min-width:0}
 .fact b{overflow-wrap:anywhere}
+/* demo clips inside the CTA */
+.cta-clip{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:24px;align-items:center}
+.cta-clip .clip{display:block;width:100%;aspect-ratio:1/1;border-radius:12px;background:#0B1530}
+.cta-clip .clip-note{font-size:13.5px;color:#8FA0C4;margin-top:10px}
+.cta-clip .btn{margin-top:16px}
+@media (max-width:640px){.cta-clip{grid-template-columns:1fr}}
